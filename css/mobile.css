@@ -148,51 +148,86 @@
 /* =========================
    MOBILE HERO
 ========================= */
-    .hero .container{
-        padding:25px 20px;      /* Hero کے اندر جگہ */
-        min-height:auto;         /* Height خود Adjust ہوگی */
+  .hero{
+    background:#0f0d13;
+    padding:1vmin;               /* Hero کے اوپر نیچے کا فاصلہ */    
+}
+.hero .container{
+     border:0.5vw solid #cca55e;     /* Golden Border */
+     border-radius:2vw;           /* گول کنارے */
+/* padding: top right bottom left;*/
+     padding: 1vh 0.5vw 1vh 0.5vw;
+     min-height:1.01vh; 
     }
 
-    .hero-area{
-        flex-direction:column;   /* Image نیچے آ جائے */
-        gap:20px;                /* Text اور Image کا فاصلہ */
-        text-align:center;       /* Text درمیان میں */
-    }
+.hero-area{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-between;
+    gap:0;
+}
 
-    .hero-content{
-        order:1;
-    }
+.hero-content{
+    flex:1 1 48%;
+    min-width:0;
+}
+.hero-content h5{
+    color:#d4af37;
+    font-size:clamp(8px, 2.1vw, 14px);
+    line-height:1.3;
+    margin-bottom:0.1em;           /* نیچے کم فاصلہ */
+}
+.hero-content h1{
+    margin:0;
+    font-size:clamp(15px, 4vw, 26px);
+    line-height:1.2;
+}
+
+.maximum-pleasure{
+    color:#cca55e;
+    font-size:clamp(10px, 2.7vw, 17px);
+    font-weight:600;
+    line-height:1.3;
+    margin-bottom:0.3em;
+}
+
+.hero-content p{
+    color:#bbbbbb;
+    font-size:clamp(9px, 2.3vw, 14px);
+    line-height:1.4;
+    margin-bottom:0.5em;
+}
 
 .hero-image{
     order:2;
-
-    flex:1.3;
+    flex:1 1 52%;
+    min-width:0;
     display:flex;
     justify-content:center;
     align-items:center;
 }
-
-    .maximum-confidence,
-    .maximum-pleasure{
-        font-size:32px;          /* Mobile Heading */
-    }
-
-    .hero-content p{
-        font-size:15px;
-        line-height:1.6;
-    }
 .hero-image img{
     width:100%;
-    max-width:320px;
+    max-width:100%;
     height:auto;
+    max-height:clamp(110px, 30vw, 220px);
     object-fit:contain;
+    transform:none;
+    padding:0;
 }
 
-    .shop-btn{
-        display:inline-block;    /* Button اپنی Width پر رہے */
-        padding:12px 30px;
-    }
-
+.shop-btn{
+    display:inline-block;
+    background:#cca55e;
+    color:#111;
+    padding:clamp(5px, 1vh, 9px) clamp(8px, 2vw, 14px);
+    border-radius:8px;
+    font-size:clamp(9px, 2.2vw, 13px);
+    font-weight:600;
+    text-decoration:none;
+    transition:.3s ease;
+}
     /* =========================
    MOBILE FEATURES
 ========================= */
