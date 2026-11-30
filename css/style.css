@@ -471,18 +471,16 @@ HEADER Logo, Search, Right Icon
 .hero-content{
     flex:0.8;
 }
+.hero-content small{
+    margin:0;
+    line-height:1.1;              /* دونوں لائنیں قریب */
+}
 
 .hero-content h5{
     color:#d4af37;
     font-size:16px;
     margin-bottom:10px;           /* نیچے کم فاصلہ */
 }
-
-.hero-content h1{
-    margin:0;
-    line-height:1.1;              /* دونوں لائنیں قریب */
-}
-
 .maximum-confidence{
     color:#ffffff;
     font-size:48px;
