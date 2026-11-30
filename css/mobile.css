@@ -213,7 +213,7 @@
     height:auto;
     max-height:clamp(110px, 30vw, 220px);
     object-fit:contain;
-    transform:scale(1.08);
+    transform:scale(1.0);
     padding:0;
 }
 
