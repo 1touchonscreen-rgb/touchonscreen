@@ -172,7 +172,7 @@
     flex:1 1 48%;
     min-width:0;
 }
-.hero-content h5{
+.hero-content small{
     color:#d4af37;
     font-size:clamp(8px, 2.1vw, 14px);
     line-height:1.3;
