@@ -206,6 +206,8 @@
     display:flex;
     justify-content:center;
     align-items:center;
+    padding:0;
+    margin:0;
 }
 .hero-image img{
     width:100%;
@@ -215,6 +217,11 @@
     object-fit:contain;
     transform:scale(1.0);
     padding:0;
+    position:relative;
+    top:-10px;  /* photo upar jayegi. */
+    top:10px;  /* photo neeche jayegi.*/
+    left:10px;  /* photo right jayegi.*/
+    left:-10px;  /* photo left jayegi.*/
 }
 
 .shop-btn{
