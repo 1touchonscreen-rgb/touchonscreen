@@ -450,11 +450,12 @@ HEADER Logo, Search, Right Icon
     padding:10px 0;               /* Hero کے اوپر نیچے کا فاصلہ */
 }
 
-.hero .container{
-    border:1px solid #cca55e;     /* Golden Border */
-    border-radius:12px;           /* گول کنارے */
-    padding:40px 50px;            /* اندر کی جگہ */
-    min-height:430px;             /* Hero کی اونچائی */
+.hero .container {
+    border: 1px solid #cca55e;
+    border-radius: 12px;
+                /*(top aur bottom)          (left aur right) */
+    padding: clamp(16px, 1.0vw, 40px) clamp(18px, 3.5vw, 50px);
+    min-height: auto;
 }
 
 .hero-area{
