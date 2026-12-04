@@ -472,32 +472,24 @@ HEADER Logo, Search, Right Icon
     flex:0.8;
 }
 .hero-content small{
+    font-size: clamp(12px, 1.1vw, 15px);
     margin:0;
-    line-height:1.1;              /* دونوں لائنیں قریب */
+    line-height:1.1;             /* دونوں لائنیں قریب */
 }
-
-.hero-content h5{
-    color:#d4af37;
-    font-size:16px;
-    margin-bottom:10px;           /* نیچے کم فاصلہ */
-}
-.maximum-confidence{
-    color:#ffffff;
-    font-size:48px;
-    font-weight:700;
-    margin-bottom:5px;
+.hero-content h1 {
+    font-size: clamp(28px, 3.5vw, 48px);
 }
 
 .maximum-pleasure{
+    font-size: clamp(24px, 3.2vw, 44px);
     color:#cca55e;
-    font-size:48px;
     font-weight:700;
     margin-bottom:15px;
 }
 
 .hero-content p{
+    font-size: clamp(14px, 1.3vw, 18px);
     color:#bbbbbb;
-    font-size:17px;
     line-height:1.7;
     margin-bottom:25px;
 }
