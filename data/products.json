@@ -1359,7 +1359,7 @@
     "id": 56,
     "name": "BIOAQUA Aloe Vera Sunscreen SPF 60 PA++ in Pakistan",
     "price": 2500,
-    "category": "",
+    "category": "face-cream",
     "images": [
         "images/BIOAQUA Aloe Vera Sunscreen SPF 60 PA++ in Pakistan.webp",
         "images/BIOAQUA Aloe Vera Sunscreen SPF 60 PA++.webp",
@@ -1387,7 +1387,7 @@
     "id": 57,
     "name": "Loyi Sun Guard SPF 30 PA++ Sunscreen in Pakistan",
     "price": 2500,
-    "category": "",
+    "category": "face-cream",
     "images": [
         "images/Loyi Sun Guard SPF 30 PA++ Sunscreen in Pakistan.webp"
     ],
