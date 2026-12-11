@@ -238,29 +238,29 @@
     /* =========================
    MOBILE FEATURES
 ========================= */
-    .feature-grid{
+.feature-grid{
         display:grid;
         grid-template-columns:repeat(2,1fr); /* ایک لائن میں 2 باکس */
-        gap:15px;                            /* باکس کے درمیان فاصلہ */
+        gap:clamp(5px, 2vw, 10px);                            /* باکس کے درمیان فاصلہ */
     }
 
     .feature-box{
-        padding:18px 12px;                   /* اندر مناسب جگہ */
+       padding:clamp(6px, 1.5vw, 10px) clamp(5px, 1vw, 8px);   /* اندر مناسب جگہ */
         text-align:center;                   /* سب درمیان میں */
     }
 
     .feature-box i{
-        font-size:24px;                      /* آئیکن سائز */
-        margin-bottom:10px;
+        font-size:clamp(14px, 3vw, 18px);    /* آئیکن سائز */
+        margin-bottom:8px;
     }
 
     .feature-box h3{
-        font-size:15px;                      /* عنوان */
+        font-size:clamp(8px, 2vw, 9px);   /* عنوان */
         margin-bottom:6px;
     }
 
     .feature-box p{
-        font-size:13px;                      /* پیراگراف */
+        font-size:clamp(7px, 1vw, 6px);    /* پیراگراف */
         line-height:1.4;
     }
 
