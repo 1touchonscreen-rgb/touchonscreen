@@ -241,7 +241,7 @@
 .feature-grid{
         display:grid;
         grid-template-columns:repeat(2,1fr); /* ایک لائن میں 2 باکس */
-        gap:clamp(5px, 2vw, 10px);                            /* باکس کے درمیان فاصلہ */
+        gap:clamp(3px, 1vw, 8px);                            /* باکس کے درمیان فاصلہ */
     }
 
     .feature-box{
