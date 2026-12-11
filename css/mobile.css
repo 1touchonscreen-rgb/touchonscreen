@@ -148,14 +148,16 @@
 /* =========================
    MOBILE HERO
 ========================= */
-  .hero{
+ .hero{
     background:#0f0d13;
-    padding:1vmin;               /* Hero کے اوپر نیچے کا فاصلہ */    
+    padding:0 1vmin;  /* Hero کے اوپر نیچے کا فاصلہ */ 
+    margin-bottom: 0;               
 }
 .hero .container{
      border:0.5vw solid #cca55e;     /* Golden Border */
      border-radius:2vw;           /* گول کنارے */
-/* padding: top right bottom left;*/
+
+   /* padding: top right bottom left;*/
      padding: 1vh 0.5vw 1vh 0.5vw;
      min-height:1.01vh; 
     }
@@ -235,14 +237,19 @@
     text-decoration:none;
     transition:.3s ease;
 }
-    /* =========================
-   MOBILE FEATURES
-========================= */
+      /* =========================
+            MOBILE FEATURES
+       ========================= */
+    .features{
+        margin-top:1px;
+        padding-top:10px;
+    }
 .feature-grid{
         display:grid;
         grid-template-columns:repeat(2,1fr); /* ایک لائن میں 2 باکس */
         gap:clamp(3px, 1vw, 8px);                            /* باکس کے درمیان فاصلہ */
     }
+   
 
     .feature-box{
        padding:clamp(6px, 1.5vw, 10px) clamp(5px, 1vw, 8px);   /* اندر مناسب جگہ */
@@ -264,9 +271,9 @@
         line-height:1.4;
     }
 
-    /* =========================
+      /* =========================
    MOBILE PRODUCT TITLES & VIEW ALL BUTTON
-========================= */
+      ========================= */
 
 
 
