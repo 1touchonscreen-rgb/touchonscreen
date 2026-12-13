@@ -1359,7 +1359,7 @@
     "id": 56,
     "name": "BIOAQUA Aloe Vera Sunscreen SPF 60 PA++ in Pakistan",
     "price": 2500,
-    "category": "face-cream",
+    "category": "sunscreen",
     "images": [
         "images/BIOAQUA Aloe Vera Sunscreen SPF 60 PA++ in Pakistan.webp",
         "images/BIOAQUA Aloe Vera Sunscreen SPF 60 PA++.webp",
@@ -1387,7 +1387,7 @@
     "id": 57,
     "name": "Loyi Sun Guard SPF 30 PA++ Sunscreen in Pakistan",
     "price": 2500,
-    "category": "face-cream",
+    "category": "sunscreen",
     "images": [
         "images/Loyi Sun Guard SPF 30 PA++ Sunscreen in Pakistan.webp",
         "images/Loyi Sun Guard SPF 30 PA++ Sunscreen.webp"
@@ -1416,7 +1416,7 @@
     "id": 58,
     "name": "Beauty of Joseon Relief Sun Rice + Probiotics SPF 50+ PA++++ in Pakistan",
     "price": 1800,
-    "category": "face-cream",
+    "category": "sunscreen",
     "images": [
         "images/Beauty of Joseon Relief Sun Rice + Probiotics SPF 50+ PA++++ in Pakistan.webp",
         "images/Beauty of Joseon Relief Sun Rice + Probiotics SPF 50+ PA++++.webp",
@@ -1445,7 +1445,7 @@
     "id": 59,
     "name": "Mocallure Whitening Sunscreen Spray in Pakistan",
     "price": 2500,
-    "category": "face-cream",
+    "category": "sunscreen",
     "images": [
         "images/Mocallure Whitening Sunscreen Spray.webp",
         "images/Mocallure Whitening Sunscreen Spray in Pakistan.webp"
@@ -1471,7 +1471,7 @@
     "id": 60,
     "name": "Disaar SPF 50+ Sunscreen Bronze Foundation in Pakistan",
     "price": 2300,
-    "category": "face-cream",
+    "category": "sunscreen",
     "images": [
         "images/Disaar SPF 50+ Sunscreen Bronze Foundation in Pakistan.webp"
     ],
