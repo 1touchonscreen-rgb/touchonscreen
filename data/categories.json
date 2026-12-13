@@ -38,6 +38,24 @@
     }
   ]
 },
+
+    {
+        "name": "Skin Care",
+        "slug": "skin-care",
+        "subcategories": [
+            {
+                "name": "Sunscreen",
+                "slug": "sunscreen",
+                "link": "category.html?cat=sunscreen"
+            },
+            {
+                "name": "After Sun Screen",
+                "slug": "after-sun-screen",
+                "link": "category.html?cat=after-sun-screen"
+            }
+    
+  ]
+},
      {
         "name": "Male Products",
         "slug": "male-products",
