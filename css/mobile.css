@@ -141,115 +141,135 @@
 /* ==============================
    MOBILE CATEGORY DROPDOWN
 ============================== */
+/* 1. NAVBAR & MAIN MENU */
+.navbar .container {
+    padding: 0 clamp(8px, 3vw, 14px);
+}
 
-    /* 1. NAVBAR & MAIN MENU */
-    .navbar .container {
-        padding: 0 clamp(8px, 3vw, 14px);
-    }
+.nav-menu {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: clamp(12px, 4vw, 20px);
+    padding: clamp(8px, 2.5vw, 12px) 0;
+    margin: 0;
+    list-style: none;
+}
 
-    .nav-menu {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: flex-start;
-        gap: clamp(6px, 2vw, 10px);
-        padding: clamp(8px, 2.5vw, 12px) 0;
-        margin: 0;
-        list-style: none;
-    }
+.nav-menu > li {
+    margin: 0;
+}
 
-    .nav-menu > li {
-        margin: 0;
-    }
+.nav-menu > li > a {
+    display: inline-flex;
+    align-items: center;
+    gap: clamp(4px, 1.5vw, 6px);
+    font-size: clamp(0.82rem, 3.4vw, 0.92rem);
+    padding: clamp(6px, 1.8vw, 8px) clamp(8px, 2.5vw, 12px);
+    border-radius: clamp(4px, 1.5vw, 6px);
+    text-decoration: none;
+    white-space: nowrap;
+}
 
-    .nav-menu > li > a {
-        display: inline-flex;
-        align-items: center;
-        gap: clamp(4px, 1.5vw, 6px);
-        font-size: clamp(0.82rem, 3.4vw, 0.92rem);
-        padding: clamp(6px, 1.8vw, 8px) clamp(8px, 2.5vw, 12px);
-        border-radius: clamp(4px, 1.5vw, 6px);
-        text-decoration: none;
-        white-space: nowrap;
-    }
+/* 2. CATEGORY DROPDOWN (Sirf Button / Trigger) */
+.category-dropdown {
+    position: relative;
+    width: auto;
+}
 
-    /* 2. CATEGORY DROPDOWN (Sirf Button / Trigger) */
-    .category-dropdown {
-        position: relative;
-        width: auto;
-    }
+.category-dropdown > a,
+.nav-menu > li.category-dropdown > a,
+.nav-menu > li.category-dropdown > button {
+    display: inline-flex;
+    align-items: center;
+    gap: clamp(4px, 1.5vw, 8px);
+    width: fit-content;
+    max-width: max-content;
+    padding: 2px 3px;
+    box-sizing: border-box;
+    white-space: nowrap;
+}
 
-    .category-dropdown > a {
-        display: inline-flex;
-        align-items: center;
-        gap: clamp(5px, 1.8vw, 8px);
-        cursor: pointer;
-    }
+/* 3. CATEGORY MENU (Andar ki list) */
+.category-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    width: max-content;
+    min-width: 210px;
+    max-width: 92vw;
+    max-height: 70vh;
+    overflow-y: auto;
+    overflow-x: auto;
+    box-sizing: border-box;
+    padding: clamp(6px, 2vw, 10px);
+    margin: 0;
+    list-style: none;
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: clamp(6px, 2vw, 10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+}
 
-    /* 3. CATEGORY MENU (Andar ki list - Alag CSS) */
-    .category-menu {
-        display: none;
-        position: absolute;
-        top: calc(100% + 6px);
-        left: 0;
-        width: clamp(220px, 75vw, 290px);
-        max-height: 70vh;
-        overflow-y: auto;
-        padding: clamp(6px, 2vw, 10px);
-        margin: 0;
-        list-style: none;
-        background-color: #1a1a1a;
-        border: 1px solid #333;
-        border-radius: clamp(6px, 2vw, 10px);
-        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
-        z-index: 1000;
-    }
+.category-dropdown.active .category-menu {
+    display: block;
+}
 
-    .category-dropdown.active .category-menu {
-        display: block;
-    }
+.category-menu ul,
+.category-menu .sub-category-menu {
+    width: max-content;
+    min-width: 210px;
+    max-width: 92vw;
+    box-sizing: border-box;
+    overflow-x: auto;
+}
 
-    .category-menu li {
-        position: static !important;
-        width: 100%;
-        margin: 0;
-    }
+.category-menu li {
+    position: static !important;
+    width: 100%;
+    margin: 0;
+}
 
-    .category-menu a { 
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        width: 100%;
-        padding: clamp(7px, 2vw, 9px) clamp(8px, 2.5vw, 12px);
-        font-size: clamp(0.82rem, 3.2vw, 0.9rem);
-        color: #ffffff;
-        text-decoration: none;
-        border-radius: 4px;
-        box-sizing: border-box;
-    }
+.category-menu li > a {
+    white-space: nowrap;
+}
 
-    /* Subcategories (Desktop absolute hover ko mobile par block list banaya) */
-    .category-menu .sub-category {
-        position: static !important;
-        display: block !important;
-        width: 100%;
-        padding-left: clamp(12px, 4vw, 18px);
-        margin: 2px 0 6px 0;
-        list-style: none;
-        border-left: 1px solid #d4af37;
-    }
+.category-menu a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: clamp(7px, 2vw, 9px) clamp(8px, 2.5vw, 12px);
+    font-size: clamp(0.82rem, 3.2vw, 0.9rem);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
 
-    .category-menu .sub-category a {
-        font-size: clamp(0.78rem, 3vw, 0.86rem);
-        color: #cccccc;
-        padding: clamp(5px, 1.5vw, 7px) clamp(8px, 2vw, 10px);
-    }
+/* Subcategories */
+.category-menu .sub-category {
+    position: static !important;
+    display: block !important;
+    width: 100%;
+    padding-left: clamp(12px, 4vw, 18px);
+    margin: 2px 0 6px 0;
+    list-style: none;
+    border-left: 1px solid #cca55e;
+}
 
-    /* Mobile par side-arrow hide karein kyunki sub-categories neeche khuli hain */
-    .category-menu a i.fa-angle-right { 
-        display: none;
-    }
+.category-menu .sub-category a {
+    font-size: clamp(0.78rem, 3vw, 0.86rem);
+    color: #cccccc;
+    padding: clamp(5px, 1.5vw, 7px) clamp(8px, 2vw, 10px);
+}
 
+.category-menu a i.fa-angle-right {
+    display: none;
+}
 /* ==============================
     Home shop About contact
 ============================== */
@@ -265,9 +285,26 @@
 }
 
 .nav-menu > li.category-dropdown {
-    margin-right: 12 px;
+  flex: 0 0 auto !important;
+  width: fit-content !important;
+  max-width: fit-content !important;
+}
+.nav-menu > li.category-dropdown > a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 5px !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  padding: 5px 8px !important; /* pehla number upar-neeche, doosra dayen-bayen */
+  box-sizing: border-box !important;
 }
 
+.nav-menu > li.category-dropdown > a i,
+.nav-menu > li.category-dropdown > a svg {
+  margin-left: 0 !important;
+}
 .nav-menu > li:not(.category-dropdown) {
     margin: 0;
 }
