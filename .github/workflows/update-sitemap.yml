@@ -1,14 +1,15 @@
 name: Update Sitemap
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
     paths:
-      - "data/products.json"
-      - "data/categories.json"
-      - "generate-sitemap.js"
-      - "generate-products.js"
+      - 'data/products.json'
+      - 'data/categories.json'
+      - 'generate-sitemap.js'
+      - 'generate-products.js'
 
 permissions:
   contents: write
@@ -20,7 +21,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: '20'
       - run: node generate-products.js
       - run: node generate-sitemap.js
       - run: |
