@@ -18,7 +18,14 @@ window.productsPromise
 .catch(error => console.log(error));
 
 
-
+function slugify(text = "") {
+    return String(text)
+        .toLowerCase()
+        .trim()
+        .replace(/&/g, "-and-")
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "");
+}
 // ==========================
 // DISPLAY PRODUCTS
 // ==========================
@@ -36,7 +43,7 @@ async function displayProducts(products){
 
         container.innerHTML += `
 
-<a href="product.html?id=${product.id}" class="product-card">
+ <a href="/products/${slugify(product.name)}/" class="product-card">
 
     <div class="product-image">
 
