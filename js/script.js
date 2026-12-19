@@ -4,11 +4,38 @@
 
 
 // ==============================
+// SLUG HELPER (MATCHES SHARE GENERATOR & PRODUCT.JS)
+// ==============================
+
+function slugifyProduct(text = "") {
+    return String(text)
+        .toLowerCase()
+        .trim()
+        .replace(/&/g, "-and-")
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "");
+}
+
+function getProductUrl(product) {
+    return `/products/${slugifyProduct(product.name)}/`;
+}
+
+function getCurrentProductSlug() {
+    const parts = window.location.pathname.split("/").filter(Boolean);
+    const productsIndex = parts.indexOf("products");
+
+    if (productsIndex !== -1 && parts[productsIndex + 1]) {
+        return decodeURIComponent(parts[productsIndex + 1]).replace(/\/+$/, "");
+    }
+    return null;
+}
+
+// ==============================
 // SHARED PRODUCTS DATA
 // ==============================
 // products.json ko baar-baar fetch hone se bachata hai
 
-window.productsPromise = window.productsPromise || fetch("data/products.json")
+window.productsPromise = window.productsPromise || fetch("/data/products.json")
     .then(response => {
 
         if (!response.ok) {
@@ -56,7 +83,7 @@ if (window.innerWidth > 768) {
                     latestProductsContainer.innerHTML += `
 
                         <a
-                            href="product.html?id=${product.id}"
+                            href="${getProductUrl(product)}"
                             class="product-card"
                         >
 
@@ -112,55 +139,55 @@ if (window.innerWidth > 768) {
 
                 // Yahan featured category change karni hai
 
-                 const featuredCategory = "hair-care";
+                const featuredCategory = "hair-care";
 
-const featuredProducts = products
-    .filter(product => product.category === featuredCategory)
-    .slice(0, 4);
-featuredProducts.forEach(product => {
+                const featuredProducts = products
+                    .filter(product => product.category === featuredCategory)
+                    .slice(0, 4);
 
+                featuredProducts.forEach(product => {
 
-                        featuredContainer.innerHTML += `
+                    featuredContainer.innerHTML += `
 
-                            <a
-                                href="product.html?id=${product.id}"
-                                class="product-card"
-                            >
+                        <a
+                            href="${getProductUrl(product)}"
+                            class="product-card"
+                        >
 
-                                <div class="product-image">
+                            <div class="product-image">
 
-                                   <img
-                                     src="${product.images[0]}"
-                                     alt="${product.name}"
-                                     loading="lazy"
-                                     decoding="async"
-                                  >
+                               <img
+                                 src="${product.images[0]}"
+                                 alt="${product.name}"
+                                 loading="lazy"
+                                 decoding="async"
+                              >
 
-                                </div>
+                            </div>
 
-                                <div class="product-info">
+                            <div class="product-info">
 
-                                    <h3>${product.name}</h3>
+                                <h3>${product.name}</h3>
 
-                                    <div
-                                        class="featured-rating"
-                                        id="featured-rating-${product.id}"
-                                    ></div>
+                                <div
+                                    class="featured-rating"
+                                    id="featured-rating-${product.id}"
+                                ></div>
 
-                                    <p>Rs. ${product.price}</p>
+                                <p>Rs. ${product.price}</p>
 
-                                </div>
+                            </div>
 
-                            </a>
+                        </a>
 
-                        `;
+                    `;
 
-                        renderProductRating(
-                            product.id,
-                            `featured-rating-${product.id}`
-                        );
+                    renderProductRating(
+                        product.id,
+                        `featured-rating-${product.id}`
+                    );
 
-                    });
+                });
 
             }
 
@@ -300,7 +327,7 @@ if (searchInputs.length > 0 || searchButtons.length > 0) {
                                 document.createElement("a");
 
                             suggestion.href =
-                                `product.html?id=${product.id}`;
+                                getProductUrl(product);
 
                             suggestion.className =
                                 "search-suggestion";
@@ -371,7 +398,7 @@ if (searchInputs.length > 0 || searchButtons.length > 0) {
                         if (product) {
 
                             window.location.href =
-                                `product.html?id=${product.id}`;
+                                getProductUrl(product);
 
                         }
 
@@ -437,7 +464,7 @@ if (searchInputs.length > 0 || searchButtons.length > 0) {
                         if (product) {
 
                             window.location.href =
-                                `product.html?id=${product.id}`;
+                                getProductUrl(product);
 
                         }
 
@@ -480,7 +507,7 @@ if (floatingWhatsApp) {
 
 
             // ==========================
-            // PRODUCT PAGE
+            // PRODUCT PAGE (SLUG OR ID)
             // ==========================
 
             const productId =
@@ -488,17 +515,21 @@ if (floatingWhatsApp) {
                     window.location.search
                 ).get("id");
 
+            const productSlug = getCurrentProductSlug();
 
-            if (productId) {
+
+            if (productSlug || productId) {
 
                 window.productsPromise
                     .then(products => {
 
                         const product =
-                            products.find(
-                                item =>
-                                    item.id == productId
-                            );
+                            products.find(item => {
+                                if (productSlug) {
+                                    return slugifyProduct(item.name) === productSlug;
+                                }
+                                return item.id == productId;
+                            });
 
 
                         if (product) {
