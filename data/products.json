@@ -1524,7 +1524,7 @@
     {
     "id": 62,
     "name": "Ladies Custom Stitching Service",
-    "price": 5000,
+    "price": "On Deal",
     "category": "tailor-shop",
     "images": [
         "images/Ladies Custom Stitching Service.webp"
@@ -1543,7 +1543,7 @@
     {
     "id": 63,
     "name": "Ladies Custom Stitching Service (Summer Special)",
-    "price": 5000,
+    "price": "On Deal",
     "category": "tailor-shop",
     "images": [
         "images/Ladies Custom Stitching Service (Summer Special).webp"
@@ -1563,7 +1563,7 @@
     {
     "id": 64,
     "name": "Ladies Custom Stitching Service (Bespoke Summer Suit)",
-    "price": 50000,
+    "price": "On Deal",
     "category": "tailor-shop",
     "images": [
         "images/Ladies Custom Stitching Service (Bespoke Summer Suit).webp"
@@ -1583,7 +1583,7 @@
     {
     "id": 65,
     "name": "Ladies Custom Stitching Service (Summer Collection)",
-    "price": 50000,
+    "price": "On Deal",
     "category": "tailor-shop",
     "images": [
         "images/Ladies Custom Stitching Service (Summer Collection).webp"
