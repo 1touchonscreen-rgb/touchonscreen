@@ -168,9 +168,9 @@ window.productsPromise
         // ==============================
 
         document.getElementById("product-name").textContent = product.name;
-        document.getElementById("product-price").textContent = "Rs. " + Number(product.price);
+        document.getElementById("product-price").textContent = "Rs. " + product.price;
         document.getElementById("product-short-description").textContent =
-            product.shortDescription || "Product details coming soon";
+        product.shortDescription || "Product details coming soon";
 
         // ==============================
         // BUY NOW
