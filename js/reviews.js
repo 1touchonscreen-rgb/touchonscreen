@@ -118,7 +118,7 @@ async function loadReviews() {
 
     try {
 
-        const response = await fetch("data/reviews.json");
+        const response = await fetch("/data/reviews.json");
 
         allReviews = await response.json();
 
